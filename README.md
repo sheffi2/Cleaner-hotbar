@@ -21,7 +21,3 @@ Windows PowerShell 5.1 is enough; nothing else needs to be installed.
     powershell -ExecutionPolicy Bypass -File icon.ps1 -Out .\pack
 
 Delete `pack\icon.png`, then zip the contents of `pack` (so `pack.mcmeta` is at the top of the zip).
-
-## License
-
-MIT
